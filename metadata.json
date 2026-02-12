@@ -1,0 +1,8 @@
+{
+  "name": "GemTube",
+  "description": "A feature-rich YouTube clone with integrated Gemini AI for video summaries, smart insights, and content generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
